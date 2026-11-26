@@ -1,0 +1,282 @@
+{
+  "brand": "White Corner",
+  "handle": "white_corner",
+  "instagram": "https://www.instagram.com/white_corner/",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "followersDisplay": "35.1K",
+  "followersObserved": 35100,
+  "latestVisiblePost": "2026-11-21",
+  "researchDate": "2026-11-26",
+  "profileObservedDate": "2026-11-22",
+  "profileBio": "Log In\nSign Up\nwhite_corner\n35.1K followers\n4,756 following\nWHITE CORNER\nAcross Lebanon 🚚\nExchanging (within 24 hours only)\nContact us👇wtsp or DM\nFEEDBACK\nSALE\nSETS\nJackets\nTops\nJumpsuit\nDresses\nSwimwear\nUnderwear\nBottoms\n",
+  "bioLinks": [],
+  "branches": [],
+  "about": "White Corner shares women’s clothing, occasion looks and accessories through its official Instagram profile. Explore the photographed references, save a shortlist and contact the team to confirm current choices.",
+  "hours": "Confirm current shop hours with the team",
+  "heroImage": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/07.jpg",
+  "storyImage": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/10.jpg",
+  "galleryImages": [
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/01.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/02.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/03.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/04.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/05.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/06.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/07.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/08.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/09.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/10.jpg"
+  ],
+  "products": [
+    {
+      "id": "burgundy-mini-dress",
+      "name": "Burgundy Mini Dress",
+      "category": "Dresses",
+      "description": "A short burgundy dress shown from the side and back in a mirror styling image. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/01.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/reel/DgAYD-2I5rD/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/reel/DgAYD-2I5rD/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "burgundy-draped-playsuit",
+      "name": "Burgundy Draped Playsuit",
+      "category": "Coordinated looks",
+      "description": "A burgundy short playsuit with a draped neckline and fitted waist. Confirm the exact pictured cut with the shop. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/02.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Df-WguIiEgn/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Df-WguIiEgn/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "silver-pattern-clutch",
+      "name": "Silver Pattern Clutch",
+      "category": "Accessories",
+      "description": "A dark rectangular clutch with ornate silver-coloured floral and swirl decoration. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/03.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Df5PjuKCDw9/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Df5PjuKCDw9/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "white-textured-mini-dress",
+      "name": "White Textured Mini Dress",
+      "category": "Dresses",
+      "description": "A white short dress with a long textured surface, long sleeves and an open back tied at the neckline. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/04.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Df2oPwLiJWm/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Df2oPwLiJWm/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "burgundy-ankle-boots",
+      "name": "Burgundy Ankle Boots",
+      "category": "Footwear",
+      "description": "A pair of burgundy ankle boots with pointed toes, slim heels and a sparkling-looking finish. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/05.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Df0GR_ziByC/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Df0GR_ziByC/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "black-cutout-top",
+      "name": "Black Cutout Top",
+      "category": "Tops",
+      "description": "A fitted black long-sleeved top with an asymmetric cutout and clasp details near the neckline. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/06.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/DfxPv_iiEHk/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/DfxPv_iiEHk/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "burgundy-long-sleeve-dress",
+      "name": "Burgundy Long-Sleeve Dress",
+      "category": "Dresses",
+      "description": "A short burgundy V-neck dress with long gathered sleeves and a defined waist. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/07.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Dfu4cCRiD3x/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Dfu4cCRiD3x/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "black-textured-jacket",
+      "name": "Black Textured Jacket",
+      "category": "Jackets",
+      "description": "A short dark jacket with a broad textured collar and matching cuffs, styled with a black outfit. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/08.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/DfpvKd1Fh4s/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/DfpvKd1Fh4s/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "red-motif-sweater",
+      "name": "Red Motif Sweater",
+      "category": "Knitwear",
+      "description": "A red sweater with pale seasonal motifs across the chest and sleeves. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/09.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/Dfh-YOWCK1O/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/Dfh-YOWCK1O/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "brown-button-waistcoat",
+      "name": "Brown Button Waistcoat",
+      "category": "Tops",
+      "description": "A fitted brown sleeveless waistcoat with a notched neckline and contrasting buttons. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/10.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/white_corner/p/DfRkVWCiOo1/",
+      "sourcePosts": [
+        "https://www.instagram.com/white_corner/p/DfRkVWCiOo1/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    }
+  ],
+  "websiteCheck": {
+    "result": "No matching independent official website found in reviewed sources",
+    "primary": "Saved primary Instagram profile and links exported on 2026-11-22; no independent shop link appears in this saved export.",
+    "boundedSearches": [
+      "\"white_corner\" Lebanon website shop",
+      "\"white_corner\" \"shop\" Lebanon online website"
+    ],
+    "recheckedDate": "2026-11-26",
+    "sources": [
+      "https://www.instagram.com/white_corner/"
+    ],
+    "caveat": "An unlisted website cannot be ruled out. Saved primary profile observations are dated 2026-11-22; search recheck is 2026-11-26."
+  },
+  "contactEvidence": "Official Instagram used for enquiries. Saved primary profile contains no verified WhatsApp number/link.",
+  "priceEvidence": "No exact item-linked USD price is visible in the selected exported images or available saved captions. All price fields remain null. Display Ask for price; do not invent prices.",
+  "imageCaution": "Selected business-published still images include Reel covers and styled imagery where identified by source alt text. They are references, not independently verified product photography, materials, stock or brand authenticity. No video frames were extracted. Names describe visible garments rather than owner-assigned product references.",
+  "imageSources": [
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/01.jpg",
+      "post": "https://www.instagram.com/white_corner/reel/DgAYD-2I5rD/",
+      "alt": "Video by WHITE CORNER on November 21, 2026. May be an image of tights, miniskirt, dress and text.",
+      "sha256": "a007f22c4be748d74759a0967f0add5cb61cae6ac00b0fc7d05d25292700df8d"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/02.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Df-WguIiEgn/",
+      "alt": "Photo by WHITE CORNER on November 20, 2026.",
+      "sha256": "c7aa93ef27773a95b2f05d6e148c5ef3679152eac36b877e4511b070546d7ea3"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/03.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Df5PjuKCDw9/",
+      "alt": "Photo by WHITE CORNER on November 18, 2026.",
+      "sha256": "3b40393177b6e2f5c4b570728bb2d65a7206bc833bf97ecfcf51cfda37e10cc0"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/04.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Df2oPwLiJWm/",
+      "alt": "Photo by WHITE CORNER on November 17, 2026.",
+      "sha256": "4aae4490c8f892fcf3280a16971fc1a291cbec9a9d45d16095bbf8f9a0712252"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/05.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Df0GR_ziByC/",
+      "alt": "Photo by WHITE CORNER on November 16, 2026.",
+      "sha256": "8f7d19729b3aa99c335fd9b23cfccb995926de314e8d854b50eda082340cf54b"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/06.jpg",
+      "post": "https://www.instagram.com/white_corner/p/DfxPv_iiEHk/",
+      "alt": "Photo by WHITE CORNER on November 15, 2026.",
+      "sha256": "ef5afbbd575a3cfa5ad4a917bae92432ba4d570072c988847041606be90f2703"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/07.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Dfu4cCRiD3x/",
+      "alt": "Photo by WHITE CORNER on November 14, 2026.",
+      "sha256": "e821203fcf9d154622e8dc453173fa8c0738fc9c6275ee29fc4634e91db48c75"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/08.jpg",
+      "post": "https://www.instagram.com/white_corner/p/DfpvKd1Fh4s/",
+      "alt": "Photo by WHITE CORNER on November 12, 2026.",
+      "sha256": "6a1f57cca993aa704e2be59b75ed327992c2423200d9ac3887f6c21b4fd8276e"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/09.jpg",
+      "post": "https://www.instagram.com/white_corner/p/Dfh-YOWCK1O/",
+      "alt": "Photo by WHITE CORNER on November 09, 2026.",
+      "sha256": "85ea9e478f6bbae6f7a0120057f5aa2117d6c9350cb19458059ae4677e36ff49"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/white-corner/assets/10.jpg",
+      "post": "https://www.instagram.com/white_corner/p/DfRkVWCiOo1/",
+      "alt": "Photo by WHITE CORNER on November 03, 2026.",
+      "sha256": "a2cf5e671a2471b97e0df762c1954ab23b415afd60e65776023248f857da2eeb"
+    }
+  ]
+}

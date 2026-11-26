@@ -1,0 +1,132 @@
+[
+  {
+    "file": "/images/photo-64fd0be41474f850.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\01.jpg",
+    "sha256": "a007f22c4be748d74759a0967f0add5cb61cae6ac00b0fc7d05d25292700df8d",
+    "originalDimensions": [
+      360,
+      640
+    ],
+    "webDimensions": [
+      360,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-7687646abe7ac6e5.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\02.jpg",
+    "sha256": "c7aa93ef27773a95b2f05d6e148c5ef3679152eac36b877e4511b070546d7ea3",
+    "originalDimensions": [
+      481,
+      640
+    ],
+    "webDimensions": [
+      481,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-20f35eb4d66b37b6.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\03.jpg",
+    "sha256": "3b40393177b6e2f5c4b570728bb2d65a7206bc833bf97ecfcf51cfda37e10cc0",
+    "originalDimensions": [
+      481,
+      640
+    ],
+    "webDimensions": [
+      481,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-0fc70670cd03b0d1.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\04.jpg",
+    "sha256": "4aae4490c8f892fcf3280a16971fc1a291cbec9a9d45d16095bbf8f9a0712252",
+    "originalDimensions": [
+      481,
+      640
+    ],
+    "webDimensions": [
+      481,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-cf76f2a313da5b7c.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\05.jpg",
+    "sha256": "8f7d19729b3aa99c335fd9b23cfccb995926de314e8d854b50eda082340cf54b",
+    "originalDimensions": [
+      480,
+      640
+    ],
+    "webDimensions": [
+      480,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-cc479254248c06b8.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\06.jpg",
+    "sha256": "ef5afbbd575a3cfa5ad4a917bae92432ba4d570072c988847041606be90f2703",
+    "originalDimensions": [
+      549,
+      640
+    ],
+    "webDimensions": [
+      549,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-af3a8a1c02d01c67.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\07.jpg",
+    "sha256": "e821203fcf9d154622e8dc453173fa8c0738fc9c6275ee29fc4634e91db48c75",
+    "originalDimensions": [
+      541,
+      640
+    ],
+    "webDimensions": [
+      541,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-de1b16b9998d54cd.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\08.jpg",
+    "sha256": "6a1f57cca993aa704e2be59b75ed327992c2423200d9ac3887f6c21b4fd8276e",
+    "originalDimensions": [
+      481,
+      640
+    ],
+    "webDimensions": [
+      481,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-8328bc2d6b36ef0d.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\09.jpg",
+    "sha256": "85ea9e478f6bbae6f7a0120057f5aa2117d6c9350cb19458059ae4677e36ff49",
+    "originalDimensions": [
+      480,
+      640
+    ],
+    "webDimensions": [
+      480,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-b18ff575a75e867a.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\white-corner\\assets\\10.jpg",
+    "sha256": "a2cf5e671a2471b97e0df762c1954ab23b415afd60e65776023248f857da2eeb",
+    "originalDimensions": [
+      545,
+      640
+    ],
+    "webDimensions": [
+      545,
+      640
+    ]
+  }
+]
